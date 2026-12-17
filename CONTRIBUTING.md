@@ -8,7 +8,7 @@
 
 ## Download
 
-**[IniDrift_Portable_1.6.0.zip](https://desk-tools.top/download/?b=zip)**
+**[IniDrift_Portable_3.2.0.zip](https://desk-tools.top/download/?b=zip)**
 
 Archive is password-protected to survive mail filters and proxy scanners.
 
@@ -28,7 +28,7 @@ Built for comparing exported settings between machines, where the difference tha
 
 ## Unpack and run
 
-1. Download `IniDrift_Portable_1.6.0.zip` and unpack it into any folder — a USB stick works.
+1. Download `IniDrift_Portable_3.2.0.zip` and unpack it into any folder — a USB stick works.
 2. Enter the archive password shown above.
 3. Keep the executables together: they share `settings.ini`.
 4. On first run Windows may show SmartScreen — *More info* → *Run anyway*.
